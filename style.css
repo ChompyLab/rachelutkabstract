@@ -1,0 +1,215 @@
+* {
+  /* margin: 0px; */
+}
+
+body {
+  background-color: Chocolate;
+}
+
+
+h1, p, div, a {
+  font-size: 20px;
+  font-family: Courier;
+  color: Maroon;
+}
+
+h1 {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  background-color: white;
+  color: white;
+}
+
+.image {
+  display: fixed;
+  width: 2px;
+  height: 2px;
+  animation: rotating 2s linear infinite;
+}
+
+.flexbox_container {
+  display: flex;
+  width: 100%;
+}
+
+/* all of your box class stuff is below!
+  * main box color: Peru
+  * main tape color: BurlyWood
+*/
+
+    /* the top box */
+    .box_1 {
+      display: flex;
+      justify-content: center;
+      background: Peru;
+      width: 100px;
+      height: 100px;
+      border: 5px;
+      border-style: solid;
+      border-color: Sienna;
+      color: Maroon;
+      animation: drop 5s linear infinite alternate;
+
+    }
+
+    /* middle box, mid size*/
+    .box_2 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      background: Peru;
+      width: 60%;
+      height: 40%;
+      border: 5px;
+      border-style: solid;
+      border-color: Sienna;
+      color: Peru;
+
+    }
+
+    /* big boi box */
+    .box_3 {
+      display: flex;
+      justify-content: center;
+      background: Peru;
+      width: 80%;
+      height: 50%;
+      border: 4px;
+      border-style: solid;
+      border-color: Sienna;
+      color: Maroon;
+
+    }
+
+    /* dinky dinky box */
+    .box_4 {
+      margin: 2px;
+      background: Peru;
+      width: 70px;
+      height: 50px;
+      border: 10px;
+      color: Peru;
+    }
+
+    #mini {
+      display: fixed;
+      left: 500px;
+      bottom: 100px;
+      background:darkgoldenrod;
+    }
+
+  /* top tape */
+  .tape_t {
+    display: grid;
+    flex-direction: row;
+    width: 15%;
+    height: 30%;
+    align-items: center;
+/*     justify-content: ; */
+    background: BurlyWood;
+  }
+
+  /* mid block, can contain text */
+  .tape_2 {
+    display: flex;
+    align-self: center;
+    padding: 10px;
+    width: fit-content;
+    height: fit-content;
+    background: Peru;
+    
+    color: Maroon;
+  }
+
+  /* right tape */
+  .tape_r {
+    display: flex;
+    flex-direction: row;
+    align-self: right;
+    width: 30%;
+    height: 15%;
+    background: BurlyWood;
+  }
+
+  /* left tape */
+  .tape_l {
+    display: flex;
+    flex-direction: row;
+    align-self: left;
+    width: 30%;
+    height: 15%;
+    /*align-items: left;*/
+    background: BurlyWood;
+  }
+  
+  /* long tape */
+  .tape_4 {
+    display: flex;
+    width: 15%;
+    height: 100%;
+    background: BurlyWood;
+
+  }
+
+#drop_box {
+  transform-origin: center;
+  animation: drop 5s linear infinite alternate;
+  /*animation: rotating 12960000s linear infinite;*/
+}
+
+@keyframes drop {
+  0%   {top:0px;}
+  100% {top:1000px;}
+}
+
+@keyframes rotating {
+  from {
+    transform-origin: center;
+    transform: rotate(0deg);
+  }
+  to {
+    transform-origin: center;
+    transform: rotate(360deg);
+  }
+}
+
+p:hover{
+ color:coral;
+ 
+}
+/*
+#glass {
+  font-family: Arial;
+}
+*/
+
+
+
+/*
+* { /* this is a select all thing! 
+  font-size: 40px;
+  font-family: Courier;
+  color: white;
+    /* color referes to type; can use RGB or hex for this
+      * tomato is a color!!
+    */
+}
+
+
+
+
+/* can comment all of this other stuff out!!
+p {
+  font-size: 40px;
+  font-family: Courier;
+}
+
+div {
+  font-size: 40px;
+  font-family: Courier;
+}
+*/
+
+
